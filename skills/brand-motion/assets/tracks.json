@@ -1,0 +1,12 @@
+{
+  "tracks": [
+    {"in":0,"out":2.5,"type":"solid","color":"16112C"},
+    {"in":0,"out":2.5,"type":"morph","from":"M-235 0 C-140 -295 60 290 235 0","to":"M0 -187 C260 -187 260 187 0 187 C-260 187 -260 -187 0 -187","stroke":34,"color":"D0B8FF","span":1.1,"delay":0.18,"y":[800,680]},
+    {"in":1.05,"out":2.5,"type":"type","text":"Traverse","color":"FFF8E8","y":1040,"offset":[150,0],"ease":"spring","span":0.73},
+    {"in":1.36,"out":2.17,"type":"lens","x":[-160,1080],"y":730,"r":157,"ease":"linear"},
+    {"in":1.98,"out":2.5,"type":"liquid","color":"D0B8FF"},
+    {"in":2.5,"out":4,"type":"solid","color":"D0B8FF"},
+    {"in":2.5,"out":4,"type":"sequence","file":"phone/phone-{frame:04d}.png","fps":60,"scale":[0.86,1],"y":[2300,800],"span":0.6}
+  ],
+  "shutter":{"in":0.1,"out":2.5,"samples":3,"angle":144,"cuts":[2.5]}
+}

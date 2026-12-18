@@ -1,0 +1,30 @@
+{
+  "name": "Ondée",
+  "signature": "ondée.",
+  "link": "ondeeapp.fr",
+  "symbol": "ondee-waves",
+  "fonts": {},
+  "colors": [
+    ["Sauge", "A4C9AD"], ["Nuit", "021922"],
+    ["Pêche", "EFBC91"], ["Crème", "F7F1E8"]
+  ],
+  "action": "Obtenir",
+  "profile": ["Le sommeil, en douceur.", "Réveil progressif et sons apaisants"],
+  "promise": ["Le matin.", "Autrement."],
+  "words": ["Oiseaux du matin", "Pluie douce", "Vagues paisibles", "Accords doux"],
+  "benefit": ["Réveil", "progressif."],
+  "detail": ["D’abord les oiseaux.", "Puis votre mélodie."],
+  "cta": "Découvrir Ondée",
+  "poster": ["La nuit s’efface.", "Le jour se lève."],
+  "earbud": true,
+  "screens": ["media/accueil.webp","media/choix.webp","media/historique.webp"],
+  "art": ["media/hero.png","media/visuel2.png","media/visuel3.png","media/visuel4.png"],
+  "rhythm": null,
+  "audio_mode": "auto",
+  "loop": false,
+  "contacts": {},
+  "music": null,
+  "start": 0,
+  "duration": 30.033333333333335,
+  "sync": []
+}

@@ -1,0 +1,55 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="name">
+<title id="name">Brand Motion 3.0 · Motion design pour Codex</title>
+<defs>
+<linearGradient id="space" x2="1" y2=".3"><stop stop-color="#0e1020"/><stop offset="1" stop-color="#201e34"/></linearGradient>
+<linearGradient id="thread"><stop stop-color="#a8f5d0"/><stop offset=".48" stop-color="#c5e1ee"/><stop offset="1" stop-color="#ff9a72"/></linearGradient>
+<path id="ring" d="M-202 0a202 74 0 1 0 404 0a202 74 0 1 0-404 0" fill="none" stroke="url(#thread)" stroke-width="2.1"/>
+</defs>
+<rect width="1200" height="340" rx="26" fill="url(#space)"/>
+<g transform="translate(912 165) rotate(-35)">
+<use xlink:href="#ring" transform="translate(-72 0) rotate(-47.699999999999996)"/>
+<use xlink:href="#ring" transform="translate(-68 0) rotate(-45.05)"/>
+<use xlink:href="#ring" transform="translate(-64 0) rotate(-42.4)"/>
+<use xlink:href="#ring" transform="translate(-60 0) rotate(-39.75)"/>
+<use xlink:href="#ring" transform="translate(-56 0) rotate(-37.1)"/>
+<use xlink:href="#ring" transform="translate(-52 0) rotate(-34.449999999999996)"/>
+<use xlink:href="#ring" transform="translate(-48 0) rotate(-31.799999999999997)"/>
+<use xlink:href="#ring" transform="translate(-44 0) rotate(-29.15)"/>
+<use xlink:href="#ring" transform="translate(-40 0) rotate(-26.5)"/>
+<use xlink:href="#ring" transform="translate(-36 0) rotate(-23.849999999999998)"/>
+<use xlink:href="#ring" transform="translate(-32 0) rotate(-21.2)"/>
+<use xlink:href="#ring" transform="translate(-28 0) rotate(-18.55)"/>
+<use xlink:href="#ring" transform="translate(-24 0) rotate(-15.899999999999999)"/>
+<use xlink:href="#ring" transform="translate(-20 0) rotate(-13.25)"/>
+<use xlink:href="#ring" transform="translate(-16 0) rotate(-10.6)"/>
+<use xlink:href="#ring" transform="translate(-12 0) rotate(-7.949999999999999)"/>
+<use xlink:href="#ring" transform="translate(-8 0) rotate(-5.3)"/>
+<use xlink:href="#ring" transform="translate(-4 0) rotate(-2.65)"/>
+<use xlink:href="#ring" transform="translate(0 0) rotate(0.0)"/>
+<use xlink:href="#ring" transform="translate(4 0) rotate(2.65)"/>
+<use xlink:href="#ring" transform="translate(8 0) rotate(5.3)"/>
+<use xlink:href="#ring" transform="translate(12 0) rotate(7.949999999999999)"/>
+<use xlink:href="#ring" transform="translate(16 0) rotate(10.6)"/>
+<use xlink:href="#ring" transform="translate(20 0) rotate(13.25)"/>
+<use xlink:href="#ring" transform="translate(24 0) rotate(15.899999999999999)"/>
+<use xlink:href="#ring" transform="translate(28 0) rotate(18.55)"/>
+<use xlink:href="#ring" transform="translate(32 0) rotate(21.2)"/>
+<use xlink:href="#ring" transform="translate(36 0) rotate(23.849999999999998)"/>
+<use xlink:href="#ring" transform="translate(40 0) rotate(26.5)"/>
+<use xlink:href="#ring" transform="translate(44 0) rotate(29.15)"/>
+<use xlink:href="#ring" transform="translate(48 0) rotate(31.799999999999997)"/>
+<use xlink:href="#ring" transform="translate(52 0) rotate(34.449999999999996)"/>
+<use xlink:href="#ring" transform="translate(56 0) rotate(37.1)"/>
+<use xlink:href="#ring" transform="translate(60 0) rotate(39.75)"/>
+<use xlink:href="#ring" transform="translate(64 0) rotate(42.4)"/>
+<use xlink:href="#ring" transform="translate(68 0) rotate(45.05)"/>
+<use xlink:href="#ring" transform="translate(72 0) rotate(47.699999999999996)"/>
+<use xlink:href="#ring" transform="translate(76 0) rotate(50.35)"/>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<g transform="translate(73,80)" stroke="#a8f5d0" stroke-linecap="round" stroke-width="6"><path d="M0 -3V3M11 -10V10M22 -16V16M33 -10V10M44 -3V3"/></g>
+<text x="146" y="87" fill="#a8f5d0" font-weight="bold" font-size="19" letter-spacing="4">CODEX SKILL</text>
+<text x="65" y="199" font-weight="bold" font-size="91" letter-spacing="-6" fill="#fff6e8">Brand Motion<tspan fill="#ff9a72">.</tspan></text>
+<text x="74" y="267" fill="#dad9e7" font-size="24">Du logo au geste, en un seul mouvement.</text>
+<text x="552" y="86" fill="#ffb190" font-family="monospace" font-size="19">v3.0</text>
+</g></svg>

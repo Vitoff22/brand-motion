@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Accroche</title>
+<style>
+*{box-sizing:border-box}body{margin:0}
+#intro{width:1080px;height:1920px;background:#171335;color:#faf7ff;overflow:hidden;position:relative;font:700 138px/1.03 sans-serif;letter-spacing:-.07em}
+#sign{position:absolute;top:455px;left:90px;width:810px;height:430px}
+#words{position:absolute;top:980px;left:104px}
+#words div{overflow:hidden;padding-right:24px;padding-bottom:16px}
+#words span{display:block}
+#words div+div{color:#b7a7ff}
+#panel{position:absolute;inset:-40%;background:#b7a7ff;transform:rotate(-14deg)}
+</style></head>
+<body><div id="intro" data-composition-id="intro" data-start="0" data-duration="4" data-width="1080" data-height="1920">
+<svg id="sign" viewBox="0 0 820 440"><path id="route" d="M75 328 Q215 -85 391 205 T747 78" pathLength="1" stroke-dasharray="1" stroke="#f4e15a" stroke-linecap="round" stroke-width="46" fill="none"/></svg>
+<section id="words"><div><span>En selle.</span></div><div><span>Ensemble.</span></div></section>
+<div id="panel"></div></div>
+<script src="./gsap.min.js"></script><script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#route",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.04,ease:"power2.inOut"},0)
+.fromTo("#words span",{yPercent:135},{yPercent:0,duration:.68,ease:"power4.out",stagger:.091},.68)
+.fromTo("#sign",{scale:1,rotation:0},{scale:1.08,rotation:-5,duration:1.9,ease:"sine.inOut"},1.15)
+.fromTo("#panel",{yPercent:120},{yPercent:0,duration:.56,ease:"power3.inOut"},3.44);
+window.__timelines=window.__timelines||{};
+window.__timelines.intro=tl;
+</script></body></html>

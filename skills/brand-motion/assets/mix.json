@@ -1,0 +1,11 @@
+{
+  "music": null, "duration": 30.033333333333335, "start": 0, "music_db": -1,
+  "compress": false, "lufs": -14,
+  "events": [
+    {"kind":"riser","at":0.76,"length":0.86,"db":-22,"pan":[-0.25,0.25]},
+    {"kind":"impact","at":1.62,"length":0.45,"db":-12},
+    {"kind":"sub","at":5.96,"length":0.55,"db":-16},
+    {"kind":"whoosh","at":7.94,"length":0.46,"db":-14,"pan":[-0.7,0.7]},
+    {"kind":"ui","at":10.64,"length":0.16,"db":-18}
+  ]
+}

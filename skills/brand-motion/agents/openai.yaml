@@ -1,0 +1,15 @@
+interface:
+  display_name: Brand Motion
+  short_description: Motion design continu, trois rythmes et mixage musical
+  default_prompt: Utilise $brand-motion pour créer un film vertical de mon application.
+    Demande-moi le rythme (tranquille, normal ou dynamique) et le morceau avant de
+    créer le film.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
