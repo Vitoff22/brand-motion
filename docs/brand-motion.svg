@@ -1,5 +1,5 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="name">
-<title id="name">Brand Motion 3.0 · Motion design pour Codex</title>
+<title id="name">Brand Motion 3.1 · Motion design pour Codex</title>
 <defs>
 <linearGradient id="space" x2="1" y2=".3"><stop stop-color="#0e1020"/><stop offset="1" stop-color="#201e34"/></linearGradient>
 <linearGradient id="thread"><stop stop-color="#a8f5d0"/><stop offset=".48" stop-color="#c5e1ee"/><stop offset="1" stop-color="#ff9a72"/></linearGradient>
@@ -51,5 +51,5 @@
 <text x="146" y="87" fill="#a8f5d0" font-weight="bold" font-size="19" letter-spacing="4">CODEX SKILL</text>
 <text x="65" y="199" font-weight="bold" font-size="91" letter-spacing="-6" fill="#fff6e8">Brand Motion<tspan fill="#ff9a72">.</tspan></text>
 <text x="74" y="267" fill="#dad9e7" font-size="24">Du logo au geste, en un seul mouvement.</text>
-<text x="552" y="86" fill="#ffb190" font-family="monospace" font-size="19">v3.0</text>
+<text x="552" y="86" fill="#ffb190" font-family="monospace" font-size="19">v3.1</text>
 </g></svg>

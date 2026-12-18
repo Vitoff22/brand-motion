@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/brand-motion.svg" width="100%" alt="Brand Motion 3.0 — Du logo au geste, en un seul mouvement.">
+  <img src="./docs/brand-motion.svg" width="100%" alt="Brand Motion 3.1 — Du logo au geste, en un seul mouvement.">
 </p>
 
 <p align="center">
@@ -13,6 +13,18 @@
   <a href="#exports">Exports</a> ·
   <a href="./skills/brand-motion/SKILL.md">Lire le skill</a>
 </p>
+
+## Nouveautés de la version 3.1
+
+**Moins de contexte, même moteur de rendu.**
+
+- Guide principal raccourci de 60 % en nombre de caractères. Les annexes techniques restent accessibles à la demande.
+- Préparation musicale, prévisualisation, exports et contrôles orchestrés par `flow.py`.
+- Réutilisation des étapes terminées après vérification des empreintes des entrées et sorties. Une retouche déclenche de nouveaux calculs.
+- Résumés locaux bornés à 1 500 caractères pour les pages et rapports avec `notes.py`.
+- Réglages d'encodage, trois rythmes et moteur d'animation inchangés.
+
+**Validation** — Un export 1080p60 de 4,5 s et un extrait HDR10 de 16 images à 120 i/s ont donné des fichiers identiques octet par octet avant et après l'optimisation, sur la même machine. Le gain total de tokens dépend du projet.
 
 ## Une appli, trois rythmes
 
@@ -93,13 +105,26 @@ python examples/demo.py build/rapide --rhythm dynamique
 
 ### Passer du brouillon au film
 
+Utilise le brief source généré par la démo pour préparer et vérifier les sorties.
+
 ```bash
-python skills/brand-motion/scripts/studio.py build/normal/edit/ready.json build/social.mp4 --preset social
-python skills/brand-motion/scripts/raccords.py build/normal/edit/ready.json build/social.mp4 build/raccords
-python skills/brand-motion/scripts/quality.py build/social.mp4 build/controle --expect social
+python skills/brand-motion/scripts/flow.py preview build/normal/brief.json
+python skills/brand-motion/scripts/flow.py export build/normal/brief.json --only social
 ```
 
-Examine `build/raccords/joins.jpg` pour voir chaque transition avant, pendant et après le contact. La planche `build/controle/safe.jpg` aide à repérer les titres proches des commandes des réseaux sociaux. Les alertes sont à vérifier à l’œil et à l’oreille.
+La commande affiche le dossier de rendu sous `build/normal/renders/`. Ouvre `preview/board.jpg`, `preview/draft.mp4` et les planches de raccords avant l'export. Le résultat social est dans `social/social.mp4`. Les rapports complets restent sur disque dans `qa/` et `joins/`. Examine les alertes, les zones sûres et chaque raccord.
+
+Pour obtenir tous les formats, retire `--only social`. Relance la même commande après une interruption pour réutiliser les étapes vérifiées. Ajoute `--fresh` en cas de changement d'environnement.
+
+Pour un projet indépendant et modifiable, pars du modèle inclus dans le skill.
+
+```bash
+python skills/brand-motion/scripts/flow.py init mon-film
+# Compléter mon-film/brief.json et ajouter les médias et animations.
+cd mon-film
+python scripts/flow.py preview brief.json
+python scripts/flow.py export brief.json --only social
+```
 
 <a id="exports"></a>
 ## Exports
@@ -117,6 +142,7 @@ Le moteur recalcule les mouvements à chaque cadence. Le profil HDR convertit de
 
 | Pour aller plus loin | Guide |
 | --- | --- |
+| Automatiser les rendus et réduire le contexte | [Parcours optimisé](skills/brand-motion/references/parcours.md) |
 | Choisir une direction et écrire le découpage | [Dix styles visuels](skills/brand-motion/references/styles.md) |
 | Caler la pose sur la musique et construire une boucle | [Rythme et raccords](skills/brand-motion/references/continuite.md) |
 | Animer un SVG ou éclairer un téléphone dans Blender | [Animation et 3D](skills/brand-motion/references/motion.md) |
