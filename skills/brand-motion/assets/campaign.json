@@ -1,0 +1,11 @@
+{
+  "version":4, "brand":"Orbite", "goal":"teaser", "sector":"studio music",
+  "duration":8, "rhythm":"dynamique", "style":"auto", "secondary":"type",
+  "mode":"eco", "music":"sfx", "start":0, "audio_mode":"effects", "loop":true,
+  "ratios":["9:16"], "languages":["fr"], "signature":"signature",
+  "copy":{
+    "fr":{"hooks":["Tout part\nd’un point.","Et si ça\nbougeait ?","Trace\nton orbite."],"proof":"Une ligne.\nUn rythme.","action":"Crée\nta boucle.","cta":"À toi de jouer"},
+    "en":{"hooks":["Start with\na dot.","What if\nit moved?","Trace\nyour orbit."],"proof":"One line.\nOne beat.","action":"Make\nyour loop.","cta":"Get started"},
+    "es":{"hooks":["Todo empieza\ncon un punto.","¿Y si se\nmoviera?","Traza\ntu órbita."],"proof":"Una línea.\nUn ritmo.","action":"Crea\ntu bucle.","cta":"Empieza hoy"}
+  }
+}
