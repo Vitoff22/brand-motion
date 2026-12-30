@@ -23,7 +23,11 @@
 
 Orbite est une marque fictive. Les trois films de huit secondes utilisent le même scénario. Le [script de la démo](examples/orbite.py) génère les MP4 avec leurs bruitages et l’aperçu animé ci-dessus. Aucun média à télécharger.
 
-## Ce qui change avec la 4.2
+## Nouveautés de la 4.3
+
+Vérifie le cadrage d’un plan Blender sur trois images en argile, puis regarde son mouvement avec les matières d’origine. Le [guide de contrôle 3D](skills/brand-motion/references/plan-3d.md) explique comment générer un aperçu MP4 muet, annoter les défauts et reprendre un plan après correction. Blender et FFmpeg ne sont requis ensemble que pour cet aperçu animé.
+
+## Moteur de campagne 4.2
 
 **Ton scénario décide des plans.** Transforme un trait en carte, suis un geste dans l’interface et termine dans le logo. Décris les poses en JSON. Le moteur interpole la forme, l’échelle et la rotation. Tu peux aussi garder toute la scène en Python.
 
