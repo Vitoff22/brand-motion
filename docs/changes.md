@@ -1,4 +1,8 @@
-# Brand Motion 4.2
+# Brand Motion 4.3
+
+Le [contrôle de plan](../skills/brand-motion/references/plan-3d.md) ajoute des vues en argile, des aperçus Cycles sur une plage au choix et un journal de revue par version. Le script refuse de réutiliser un dossier existant. Les contrôles de mouvement, de raccords et de synchronisation restent à effectuer sur le montage.
+
+## Brand Motion 4.2
 
 [Retour au studio](../README.md) · [Guide de campagne](../skills/brand-motion/references/director.md) · [Tests](../examples/check.py)
 
