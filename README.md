@@ -1,53 +1,52 @@
 <p align="center">
-  <img src="./docs/brand-motion.svg" width="100%" alt="Brand Motion 4.2 · Une marque. Un geste. Un rythme.">
+  <img src="./docs/brand-motion.svg" width="100%" alt="Brand Motion 4.3 — Motion design pour Codex, par Vitoff22">
 </p>
 
 <p align="center">
-  <strong>Un studio de motion design pour Codex.</strong><br>
-  Dessine une trajectoire entre ton logo, ton produit et les accents d’un morceau.
+  <strong>Transforme ton logo, tes captures et ta bande-son en film de marque.</strong><br>
+  Crée dans Codex, compare plusieurs ouvertures et exporte en local.
 </p>
 
 <p align="center">
-  <a href="#installer">Installer</a>　·　<a href="#demo">Lancer la démo</a>　·　<a href="#brief">Écrire un brief</a>　·　<a href="#sorties">Exporter</a>　·　<a href="./docs/changes.md">Nouveautés</a>
+  <a href="#installer"><strong>Installer</strong></a> ·
+  <a href="#demo">Démo</a> ·
+  <a href="#brief">Brief</a> ·
+  <a href="#sorties">Exports</a> ·
+  <a href="#guides">Guides</a>
 </p>
 
----
+<p align="center">
+  <a href="./examples/orbite.py"><img src="./docs/orbite.webp" width="720" alt="Orbite en mouvement. Un cercle devient une vague, une étoile puis une orbite. De gauche à droite, Swiss, Tech et Brutal."></a>
+</p>
 
-### Orbite　/　Un mouvement, trois directions
+<p align="center"><strong>Orbite</strong>　 / 　Swiss　·　Tech　·　Brutal</p>
 
-<p align="center"><img src="./docs/orbite.webp" width="594" alt="Orbite en boucle. Un cercle devient une vague, une étoile et une orbite, dans trois directions graphiques."></p>
+Même scénario, trois directions visuelles. Suis le cercle pendant huit secondes. Sur papier crème, il trace une vague vermillon. Sur fond bleu nuit, son trajet devient lumineux. Sur vert acide, la forme violette prend toute la place.
 
-| 01　Swiss | 02　Tech | 03　Brutal |
-| :--- | :--- | :--- |
-| Papier, grille, vermillon. | Bleu nuit, profondeur, lumière froide. | Vert acide, contraste, blocs en mouvement. |
-
-Orbite est une marque fictive. Les trois films de huit secondes utilisent le même scénario. Le [script de la démo](examples/orbite.py) génère les MP4 avec leurs bruitages et l’aperçu animé ci-dessus. Aucun média à télécharger.
-
-## Nouveautés de la 4.3
-
-Vérifie le cadrage d’un plan Blender sur trois images en argile, puis regarde son mouvement avec les matières d’origine. Le [guide de contrôle 3D](skills/brand-motion/references/plan-3d.md) explique comment générer un aperçu MP4 muet, annoter les défauts et reprendre un plan après correction. Blender et FFmpeg ne sont requis ensemble que pour cet aperçu animé.
-
-## Moteur de campagne 4.2
-
-**Ton scénario décide des plans.** Transforme un trait en carte, suis un geste dans l’interface et termine dans le logo. Décris les poses en JSON. Le moteur interpole la forme, l’échelle et la rotation. Tu peux aussi garder toute la scène en Python.
-
-| Direction | Outils |
-| :--- | :--- |
-| **Création** | 11 styles combinables, trois pistes, accroches A/B/C, préférences locales sur demande |
-| **Animation** | Tracés SVG, masques, inertie, lentilles, zoom, gestes, séquences Blender |
-| **Musique** | Classement de trois extraits possibles, accents par bande de fréquences, 24 bruitages synthétiques |
-| **Déclinaisons** | 9:16 · 16:9 · 1:1 · 4:5, textes localisés, couverture, description |
-| **Finition** | Contrôle des raccords, proxy compressé, rapport éditorial, XML de montage, rendu HDR graphique |
-| **Retouches** | Cache séparé par analyse, mix et segment. Un changement de texte peut préserver tout le reste du film. |
+[Reproduire les trois films avec leurs bruitages](#demo) · [Voir le script](examples/orbite.py)
 
 <details>
-<summary><strong>Voir aussi les trois rythmes sur une interface mobile</strong></summary>
+<summary><strong>Comparer les rythmes sur une interface mobile</strong></summary>
 
-<p align="center"><img src="./docs/rhythms.webp" width="640" alt="Sillage en modes tranquille, normal et dynamique"></p>
+<p align="center"><img src="./docs/rhythms.webp" width="640" alt="Sillage à trois rythmes, du plus lent au plus rapide"></p>
 
-De gauche à droite, le mode tranquille laisse dériver le téléphone, le mode normal équilibre démonstration et lecture, le mode dynamique multiplie les gestes courts. Cet exemple utilise le moteur 3.1, toujours disponible via [demo.py](examples/demo.py).
+À gauche, le téléphone dérive lentement. Au centre, le geste laisse le temps de lire l’écran. À droite, les mouvements courts s’enchaînent. [Reproduire Sillage avec le moteur 3.1](examples/demo.py).
 
 </details>
+
+## Du premier geste au dernier plan
+
+**Direction artistique** · Combine deux des onze styles et compare trois accroches sur le même montage. En mode Signature, les trois ouvertures sont animées.
+
+**Animation** · Fais passer un trait du logo à l’interface avec des tracés SVG, des masques et des courbes de mouvement. Décris les poses en JSON ou écris une scène sur mesure en Python.
+
+**Son** · Compare trois extraits de ta piste et cale les gestes sur ses accents. Pour un film sans musique, choisis parmi 24 bruitages synthétiques ou garde le silence.
+
+**Déclinaisons** · Adapte le cadrage en vertical, paysage, carré ou 4:5. Le cache sépare les plans et le mix pour limiter les recalculs lors des retouches.
+
+> [!TIP]
+> **Nouveau en 4.3 · Contrôle des plans Blender**  
+> Vérifie le cadrage sur trois vues en argile, puis regarde un aperçu animé avec les matériaux d’origine. Note les défauts à la seconde près et recalcule le passage concerné. [Suivre le guide 3D](skills/brand-motion/references/plan-3d.md)
 
 <a id="installer"></a>
 ## Installer dans Codex
@@ -59,7 +58,7 @@ git clone https://github.com/Vitoff22/brand-motion.git
 cd brand-motion
 ```
 
-<details open>
+<details>
 <summary><strong>Windows · PowerShell</strong></summary>
 
 ```powershell
@@ -83,9 +82,9 @@ cp -R skills/brand-motion/. "$HOME/.agents/skills/brand-motion/"
 Sélectionne `$brand-motion` dans une nouvelle conversation Codex. L’installation du skill fournit les instructions et le code. Installe aussi les dépendances dans l’environnement qui calcule les images.
 
 <a id="demo"></a>
-## Lancer la démo
+## Reproduire Orbite
 
-Sur Debian ou Ubuntu, y compris sous WSL, utilise Python 3.10+ et FFmpeg avec ffprobe.
+Orbite est une marque fictive. La démo génère les trois vidéos et leurs bruitages sans média externe. Sur Debian ou Ubuntu, y compris sous WSL, utilise Python 3.10+ et FFmpeg avec ffprobe.
 
 ```bash
 sudo apt install python3-venv python3-dev build-essential pkg-config libcairo2-dev ffmpeg fonts-dejavu-core
@@ -119,7 +118,7 @@ python scripts/director.py export campaign.json --only social
 Le [modèle de campagne](skills/brand-motion/assets/campaign.json) fonctionne tel quel avec des bruitages. Retouche les textes, pas les fichiers générés. Les plans et rapports se trouvent dans `renders/`. Les éléments réutilisables restent dans `.motion/`. Après changement de système, utilise `--fresh`.
 
 <a id="sorties"></a>
-## Choisir ses sorties
+## Formats de sortie
 
 | Profil | Vertical 9:16 | Cadence | Codec |
 | :--- | ---: | ---: | :--- |
@@ -129,10 +128,16 @@ Le [modèle de campagne](skills/brand-motion/assets/campaign.json) fonctionne te
 | `hdr` | 2160 × 3840 | 120 i/s | HEVC Main 10 · PQ · BT.2020 |
 | `prores` | 2160 × 3840 | 60 i/s | ProRes 422 HQ |
 
+<details>
+<summary><strong>Masters 4K, HDR et montage dans DaVinci Resolve</strong></summary>
+
 Enlève `--only social` pour produire les quatre profils finaux. Prévois plusieurs gigaoctets pour les masters. Le HDR demande Linux ou WSL, g++ et FFmpeg avec zscale et libx265. Le fond et le compositing passent en haute précision. Les calques Cairo et les captures 8 bits conservent leurs limites.
 
 Le XML de montage décrit les coupes, le master et le mix à relier dans Resolve. Le JSON reste la source modifiable pour les lettres et les formes. Vérifie les cadences à l’import. Les traductions sont fournies par Codex ou par toi. Le classement musical et la simulation de compression demandent une vérification à l’écoute et à l’écran.
 
+</details>
+
+<a id="guides"></a>
 ## Guides de production
 
 | Besoin | Ressource |
@@ -141,6 +146,7 @@ Le XML de montage décrit les coupes, le master et le mix à relier dans Resolve
 | Décrire une campagne et ses transitions | [Guide du moteur 4.2](skills/brand-motion/references/director.md) |
 | Vérifier le son, les coupes et la lisibilité | [Revue artistique](skills/brand-motion/references/review.md) |
 | Préparer un téléphone en 3D | [Blender et animation](skills/brand-motion/references/motion.md) |
+| Contrôler un plan 3D | [Aperçus et corrections](skills/brand-motion/references/plan-3d.md) |
 | Reprendre un ancien projet | [Parcours 3.1](skills/brand-motion/references/parcours.md) |
 | Vérifier une modification | [Tests locaux](examples/check.py) · `python examples/check.py -v` |
 
